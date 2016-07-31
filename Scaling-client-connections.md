@@ -1,3 +1,4 @@
 1. Linux TCP/IP tuning for scalability - http://www.lognormal.com/blog/2012/09/27/linux-tcpip-tuning/
 2. This talks of scaling to 12m connections on the server side, but their test rig involves creating load from client m/cs that make 1.2m connections per client m/c using 19-IP-aliases - https://mrotaru.wordpress.com/2013/10/10/scaling-to-12-million-concurrent-connections-how-migratorydata-did-it/
 3. A claim to solving the C10M problem from migratorydata folks - https://mrotaru.wordpress.com/2015/05/20/how-migratorydata-solved-the-c10m-problem-10-million-concurrent-connections-on-a-single-commodity-server/
+4. Linux keeps track of the amount of unacknowledged data, which can be queried using the SIOCOUTQ ioctl() - http://blog.csdn.net/CPP_CHEN/article/details/29864509
